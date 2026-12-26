@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+token*.txt
+# La lista de marcas la genera cada quien (README)
+custom_components/mqtt_ir_remote/data/brands.tsv

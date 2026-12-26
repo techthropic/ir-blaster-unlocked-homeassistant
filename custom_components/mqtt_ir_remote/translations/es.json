@@ -1,0 +1,62 @@
+{
+  "title": "MQTT IR Remote",
+  "config": {
+    "step": {
+      "user": {
+        "title": "MQTT IR Remote",
+        "description": "Conecta un puente infrarrojo que cumpla el contrato MQTT.",
+        "data": {
+          "name": "Nombre",
+          "base_topic": "Tópico base",
+          "backup_captures": "Respaldar los códigos aprendidos"
+        },
+        "data_description": {
+          "base_topic": "La raíz de los tópicos del puente, sin barra al final.",
+          "backup_captures": "Lee cada código guardado en el puente y deja una copia en Home Assistant."
+        }
+      }
+    },
+    "error": {
+      "invalid_topic": "Ese tópico MQTT no es válido."
+    },
+    "abort": {
+      "already_configured": "Ese puente ya está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "backup_captures": "Respaldar los códigos aprendidos"
+        },
+        "data_description": {
+          "backup_captures": "Lee cada código guardado en el puente y deja una copia en Home Assistant."
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "online": {
+        "name": "Puente"
+      }
+    },
+    "sensor": {
+      "session": {
+        "name": "Sesión",
+        "state": {
+          "connecting": "Conectando",
+          "ready": "Lista",
+          "idle": "En descanso",
+          "lost": "Perdida"
+        }
+      },
+      "battery": {
+        "name": "Voltaje de las pilas"
+      },
+      "last_cut": {
+        "name": "Último corte"
+      }
+    }
+  }
+}

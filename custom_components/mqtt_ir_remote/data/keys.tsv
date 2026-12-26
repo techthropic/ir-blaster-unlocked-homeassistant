@@ -1,0 +1,207 @@
+codigo	nombre	estado
+01	Encendido	supuesta
+02	Encender	confirmada
+03	Apagar	confirmada
+04	Canal +	supuesta
+05	Canal −	supuesta
+06	Volumen +	confirmada
+07	Volumen −	confirmada
+08	Silencio	confirmada
+09	1	supuesta
+0a	2	supuesta
+0b	3	supuesta
+0c	4	supuesta
+0d	5	supuesta
+0e	6	supuesta
+0f	7	supuesta
+10	8	supuesta
+11	9	supuesta
+12	0	supuesta
+13	Enter de canal	supuesta
+14	+100	supuesta
+15	Último canal	supuesta
+16	Entrada	supuesta
+17	Externa	supuesta
+18	Reproducir	supuesta
+19	Detener	supuesta
+1a	Pausa	supuesta
+1b	Retroceder	supuesta
+1c	Adelantar	supuesta
+1d	Grabar	supuesta
+1e	Saltar adelante	supuesta
+1f	Saltar atrás	supuesta
+20	Volver al vivo	supuesta
+21	Menú	supuesta
+22	Menú de ajustes	supuesta
+23	Guía	supuesta
+24	Salir	supuesta
+25	Atrás	supuesta
+26	Arriba	supuesta
+27	Abajo	supuesta
+28	Izquierda	supuesta
+29	Derecha	supuesta
+2a	OK	supuesta
+2b	Página +	supuesta
+2c	Página −	supuesta
+2d	Favorito	supuesta
+2e	Info	supuesta
+2f	Formato de imagen	supuesta
+30	SAP (audio alterno)	supuesta
+31	Surround	supuesta
+32	Cámara lenta	supuesta
+33	Separador	supuesta
+34	Aleatorio	supuesta
+35	PIP encender	supuesta
+36	PIP apagar	supuesta
+37	PIP congelar	supuesta
+38	PIP intercambiar	supuesta
+39	PIP mover	supuesta
+3a	PIP entrada	supuesta
+3b	PIP canal +	supuesta
+3c	PIP canal −	supuesta
+3d	PIP múltiple	supuesta
+3e	Entrada 1	supuesta
+3f	Entrada 2	supuesta
+40	Entrada 3	supuesta
+41	Entrada 4	supuesta
+42	Entrada 5	supuesta
+43	Entrada 6	supuesta
+44	Entrada 7	supuesta
+45	Entrada 8	supuesta
+46	Entrada 9	supuesta
+47	Entrada 10	supuesta
+48	Lista de canales	supuesta
+49	HDMI 1	confirmada
+4a	HDMI 2	confirmada
+4b	HDMI 3	confirmada
+4c	HDMI 4	supuesta
+4d	Rojo	supuesta
+4e	Verde	supuesta
+4f	Amarillo	supuesta
+50	Azul	supuesta
+51	HDMI 5	supuesta
+52	A	supuesta
+53	B	supuesta
+54	C	supuesta
+55	D	supuesta
+56	Internet	supuesta
+57	Aplicaciones	supuesta
+58	Enlace	supuesta
+59	3D	supuesta
+5a	Modo de imagen	supuesta
+5b	Modo de sonido	supuesta
+5c	Borrar o cancelar	supuesta
+5d	En espera	supuesta
+5e	Temporizador de apagado	supuesta
+5f	Abrir o expulsar	supuesta
+60	Menú del grabador	supuesta
+61	Menú emergente	supuesta
+62	Menú de títulos	supuesta
+63	Salto rápido	supuesta
+64	Repetir lo último	supuesta
+65	Día +	supuesta
+66	Día −	supuesta
+67	Subtítulos	supuesta
+68	Velocidad de grabación	supuesta
+69	Grabaciones	supuesta
+6a	Teletexto encender	supuesta
+6b	Teletexto apagar	supuesta
+6c	Teletexto retener	supuesta
+6d	Teletexto mezclar	supuesta
+6e	Teletexto ampliar	supuesta
+6f	Hora	supuesta
+70	Teletexto actualizar	supuesta
+71	Teletexto índice	supuesta
+72	Teletexto revelar	supuesta
+73	Blanco	supuesta
+74	Morado	supuesta
+75	TV/TV digital	supuesta
+76	TV digital	supuesta
+77	TV analógica	supuesta
+78	-/-- (dos cifras)	supuesta
+79	Inicio	supuesta
+7a	Interactivo	supuesta
+7b	Servicios	supuesta
+7c	Blu-ray	supuesta
+7d	PC	supuesta
+7e	Componente 1	supuesta
+7f	Componente 2	supuesta
+80	Componente 3	supuesta
+81	DVI 1	supuesta
+82	DVI 2	supuesta
+83	Juego	supuesta
+84	Auxiliar 2	supuesta
+85	Auxiliar 3	supuesta
+86	Netflix	supuesta
+87	Vudu	supuesta
+88	Ayuda	supuesta
+89	Detener grabación	supuesta
+b0	SD	supuesta
+b1	11	supuesta
+b2	12	supuesta
+b3	Datos	supuesta
+b4	Terrestre analógica	supuesta
+b5	Terrestre digital	supuesta
+b6	Satélite de difusión	supuesta
+b7	Satélite de comunicaciones	supuesta
+b8	Elegir sintonizador	supuesta
+b9	Analógico 1	supuesta
+ba	Analógico 2	supuesta
+bb	Analógico 3	supuesta
+bc	Analógico 4	supuesta
+bd	Analógico 5	supuesta
+be	Analógico 6	supuesta
+bf	Analógico 7	supuesta
+c0	Analógico 8	supuesta
+c1	Analógico 9	supuesta
+c2	Analógico 10	supuesta
+c3	Analógico 11	supuesta
+c4	Analógico 12	supuesta
+c5	Digital 1	supuesta
+c6	Digital 2	supuesta
+c7	Digital 3	supuesta
+c8	Digital 4	supuesta
+c9	Digital 5	supuesta
+ca	Digital 6	supuesta
+cb	Digital 7	supuesta
+cc	Digital 8	supuesta
+cd	Digital 9	supuesta
+ce	Digital 10	supuesta
+cf	Digital 11	supuesta
+d0	Digital 12	supuesta
+d1	Satélite de difusión 1	supuesta
+d2	Satélite de difusión 2	supuesta
+d3	Satélite de difusión 3	supuesta
+d4	Satélite de difusión 4	supuesta
+d5	Satélite de difusión 5	supuesta
+d6	Satélite de difusión 6	supuesta
+d7	Satélite de difusión 7	supuesta
+d8	Satélite de difusión 8	supuesta
+d9	Satélite de difusión 9	supuesta
+da	Satélite de difusión 10	supuesta
+db	Satélite de difusión 11	supuesta
+dc	Satélite de difusión 12	supuesta
+dd	Satélite de comunicaciones 1	supuesta
+de	Satélite de comunicaciones 2	supuesta
+df	Satélite de comunicaciones 3	supuesta
+e0	Satélite de comunicaciones 4	supuesta
+e1	Satélite de comunicaciones 5	supuesta
+e2	Satélite de comunicaciones 6	supuesta
+e3	Satélite de comunicaciones 7	supuesta
+e4	Satélite de comunicaciones 8	supuesta
+e5	Satélite de comunicaciones 9	supuesta
+e6	Satélite de comunicaciones 10	supuesta
+e7	Satélite de comunicaciones 11	supuesta
+e8	Satélite de comunicaciones 12	supuesta
+e9	Información del programa	supuesta
+ea	Navegar programas	supuesta
+eb	Ver grabaciones programadas	supuesta
+ec	Eliminar	supuesta
+ed	Girar a la derecha	supuesta
+ee	Girar a la izquierda	supuesta
+ef	Centrar giro	supuesta
+f0	Skype	supuesta
+f1	Diferir (time slip)	supuesta
+f2	Radio o TV/Radio	supuesta
+f3	Programa por contador	supuesta
+f4	Marcar capítulo	supuesta

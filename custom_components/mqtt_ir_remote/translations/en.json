@@ -1,0 +1,62 @@
+{
+  "title": "MQTT IR Remote",
+  "config": {
+    "step": {
+      "user": {
+        "title": "MQTT IR Remote",
+        "description": "Connect an infrared bridge that follows the MQTT contract.",
+        "data": {
+          "name": "Name",
+          "base_topic": "Base topic",
+          "backup_captures": "Back up learned codes"
+        },
+        "data_description": {
+          "base_topic": "The topic root the bridge uses, without a trailing slash.",
+          "backup_captures": "Reads each code stored on the bridge and keeps a copy in Home Assistant."
+        }
+      }
+    },
+    "error": {
+      "invalid_topic": "That is not a valid MQTT topic."
+    },
+    "abort": {
+      "already_configured": "That bridge is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "backup_captures": "Back up learned codes"
+        },
+        "data_description": {
+          "backup_captures": "Reads each code stored on the bridge and keeps a copy in Home Assistant."
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "online": {
+        "name": "Bridge"
+      }
+    },
+    "sensor": {
+      "session": {
+        "name": "Session",
+        "state": {
+          "connecting": "Connecting",
+          "ready": "Ready",
+          "idle": "Resting",
+          "lost": "Lost"
+        }
+      },
+      "battery": {
+        "name": "Battery voltage"
+      },
+      "last_cut": {
+        "name": "Last disconnection"
+      }
+    }
+  }
+}
