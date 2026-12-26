@@ -10,7 +10,7 @@ Inside Home Assistant it is called **MQTT IR Remote**.
 ## Why another infrared card?
 
 Home Assistant already has many good remote-control cards. **This one exists to drive the Gear4 UnityRemote, and is meant for other devices with a similar infrared chip**, by Universal Electronics (UEI), that lost their
-app. For a Broadlink or an ESPHome emitter, another card will suit you better. It comes in two looks that **do the same things**:
+app. For a Broadlink or an ESPHome emitter, another card will suit you better. The Gear4 UnityRemote (*Gear4 Unity Remote*, PG467) is a 2010 Bluetooth universal remote for iPhone whose app is no longer available. The card comes in two looks that **do the same things**:
 
 - **Classic** (the two screenshots on the left): recreates the interface of the original Gear4 app.
 - **Home Assistant** (the two on the right): the same features, with the colors and style of your theme.
