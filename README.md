@@ -5,15 +5,19 @@
 **A universal remote on your dashboard, for infrared hardware you thought was dead.** An integration plus a card: devices, buttons, macros, gestures and favorite channels, all edited from the screen.
 Inside Home Assistant it is called **MQTT IR Remote**.
 
-![The card in its two looks: classic on the left, Home Assistant on the right](docs/looks-en.png)
+<img src="docs/demo-en.gif" width="360" alt="The card in use: actions, devices, volume, favorite channels, gestures and the button editor">
+
+*Fifteen seconds with the classic look, on the simulator and with made-up devices.*
 
 ## Why another infrared card?
 
 Home Assistant already has many good remote-control cards. **This one exists to drive the Gear4 UnityRemote, and is meant for other devices with a similar infrared chip**, by Universal Electronics (UEI), that lost their
 app. For a Broadlink or an ESPHome emitter, another card will suit you better. The Gear4 UnityRemote (*Gear4 Unity Remote*, PG467) is a 2010 Bluetooth universal remote for iPhone whose app is no longer available. The card comes in two looks that **do the same things**:
 
-- **Classic** (the two screenshots on the left): recreates the interface of the original Gear4 app.
+- **Classic** (the two screenshots on the left, below): recreates the interface of the original Gear4 app.
 - **Home Assistant** (the two on the right): the same features, with the colors and style of your theme.
+
+![The card in its two looks: classic on the left, Home Assistant on the right](docs/looks-en.png)
 
 ![A Gear4 UnityRemote next to the ESP32 board that drives it](docs/gear4-esp32.jpg)
 
@@ -72,7 +76,7 @@ failed, that helps too. Device reports go in the other repo; card problems, in t
 
 ## Brands are not included
 
-The wizard can search by brand only if you build that list yourself, because its sources forbid copying. The [reasons and the steps](https://github.com/techthropic/ir-blaster-unlocked#brands-why-the-list-is-missing-and-how-to-build-yours)
+The wizard can search by brand only if you build that list yourself, because its sources forbid copying. The [reasons and the steps](https://github.com/techthropic/ir-blaster-unlocked/blob/main/docs/brands.md)
 are in the other repo. With both repos cloned side by side, `python3 actualizar_datos.py` writes `custom_components/mqtt_ir_remote/data/brands.tsv`; copy it to the same place in your Home Assistant and restart.
 An update may remove it: copy it again. Without it, the wizard tries codes by device type.
 
@@ -82,9 +86,11 @@ An update may remove it: copy it again. Without it, the wizard tries codes by de
 
 ## Who makes this
 
-**Techthropic** is a documentary channel **in Spanish** about how technology shapes culture, power and daily life, and about what happens when the machines we bought stop obeying us. If this remote
-ended up on your dashboard, come by:
+The remote still worked. What disappeared was the app.
 
-**[YouTube](https://www.youtube.com/@Techthropic)** · [Instagram](https://www.instagram.com/techthropic) · [TikTok](https://www.tiktok.com/@techthropic) · [X](https://x.com/techthropic)
+Who gets to decide when something you paid for stops working? That's the question behind **Techthropic**, a documentary channel, in Spanish, about technology and the power behind it. The first films are on the way:
+**[subscribe on YouTube to catch the first one](https://www.youtube.com/@Techthropic)**.
+
+Also on [Instagram](https://www.instagram.com/techthropic) · [TikTok](https://www.tiktok.com/@techthropic) · [X](https://x.com/techthropic)
 
 GPL-3.0-or-later. Built with Claude (Anthropic) as coding assistant.

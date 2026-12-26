@@ -5,15 +5,19 @@ Español · **[English](README.md)**
 **Un control remoto universal en tu tablero, para aparatos infrarrojos que dabas por perdidos.** Una integración y una tarjeta: equipos, botones, acciones, gestos y canales favoritos, y todo se edita desde la pantalla.
 Dentro de Home Assistant se llama **MQTT IR Remote**.
 
-![La tarjeta en sus dos aspectos: clásico a la izquierda, Home Assistant a la derecha](docs/looks-es.png)
+<img src="docs/demo-es.gif" width="360" alt="La tarjeta en uso: acciones, equipos, volumen, canales favoritos, gestos y el editor de botones">
+
+*Quince segundos con el aspecto clásico, en el simulador y con equipos inventados.*
 
 ## ¿Por qué otra tarjeta de infrarrojo?
 
 Home Assistant ya tiene muchas y buenas tarjetas de control remoto. **Esta existe para manejar el Gear4 UnityRemote, y está pensada para otros aparatos con un chip infrarrojo parecido**, de Universal Electronics (UEI), que se
 quedaron sin app. Si lo tuyo es un Broadlink o un emisor de ESPHome, te conviene otra. El Gear4 UnityRemote (*Gear4 Unity Remote*, PG467) es un control remoto universal Bluetooth de 2010 para iPhone, y su app ya no está disponible. La tarjeta trae dos aspectos que **hacen lo mismo**:
 
-- **Clásico** (las dos capturas de la izquierda): recrea la interfaz de la app original del Gear4.
+- **Clásico** (las dos capturas de la izquierda, abajo): recrea la interfaz de la app original del Gear4.
 - **Home Assistant** (las dos de la derecha): las mismas funciones, con los colores y el estilo de tu tema.
+
+![La tarjeta en sus dos aspectos: clásico a la izquierda, Home Assistant a la derecha](docs/looks-es.png)
 
 ![Un Gear4 UnityRemote al lado de la placa ESP32 que lo maneja](docs/gear4-esp32.jpg)
 
@@ -72,7 +76,7 @@ resucitados. Si no funcionó, también sirve. Los reportes de aparatos van en el
 
 ## Las marcas no van incluidas
 
-El asistente busca por marca solo si armas tú esa lista, porque sus fuentes prohíben copiarlas. Las [razones y los pasos](https://github.com/techthropic/ir-blaster-unlocked/blob/main/README.es.md#marcas-por-qué-no-está-la-lista-y-cómo-hacer-la-tuya)
+El asistente busca por marca solo si armas tú esa lista, porque sus fuentes prohíben copiarlas. Las [razones y los pasos](https://github.com/techthropic/ir-blaster-unlocked/blob/main/docs/brands.es.md)
 están en el otro repo. Con los dos repos clonados uno al lado del otro, `python3 actualizar_datos.py` escribe `custom_components/mqtt_ir_remote/data/brands.tsv`; cópialo al mismo lugar en tu Home Assistant y reinicia.
 Una actualización puede borrarlo: vuelve a copiarlo. Sin él, el asistente prueba códigos por tipo de equipo.
 
@@ -82,9 +86,11 @@ Una actualización puede borrarlo: vuelve a copiarlo. Sin él, el asistente prue
 
 ## Quién lo hace
 
-**Techthropic** es un canal documental sobre cómo la tecnología transforma la cultura, el poder y la vida diaria, y sobre qué pasa cuando las máquinas que compramos dejan de obedecernos. Si este
-control terminó en tu tablero, pasa por el canal:
+El control seguía funcionando. Lo que desapareció fue la app.
 
-**[YouTube](https://www.youtube.com/@Techthropic)** · [Instagram](https://www.instagram.com/techthropic) · [TikTok](https://www.tiktok.com/@techthropic) · [X](https://x.com/techthropic)
+¿Quién decide cuándo deja de servir algo que ya pagaste? De eso trata **Techthropic**, un canal documental sobre la tecnología y el poder que hay detrás. Los primeros documentales están en camino:
+**[suscríbete en YouTube para ver el primero](https://www.youtube.com/@Techthropic)**.
+
+También en [Instagram](https://www.instagram.com/techthropic) · [TikTok](https://www.tiktok.com/@techthropic) · [X](https://x.com/techthropic)
 
 GPL-3.0-or-later. Hecho con Claude (Anthropic) como asistente de programación.
