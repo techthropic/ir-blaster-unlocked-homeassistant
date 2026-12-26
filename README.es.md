@@ -88,7 +88,7 @@ Una actualización puede borrarlo: vuelve a copiarlo. Sin él, el asistente prue
 
 El control seguía funcionando. Lo que desapareció fue la app.
 
-¿Quién decide cuándo deja de servir algo que ya pagaste? De eso trata **Techthropic**, un canal documental sobre la tecnología y el poder que hay detrás. Los primeros documentales están en camino:
+¿Quién decide cuándo deja de servir algo que ya pagaste? Es una de las preguntas de **Techthropic**, un canal documental sobre cómo la tecnología transforma la cultura, el poder, la economía y la vida diaria. Los primeros documentales están en camino:
 **[suscríbete en YouTube para ver el primero](https://www.youtube.com/@Techthropic)**.
 
 También en [Instagram](https://www.instagram.com/techthropic) · [TikTok](https://www.tiktok.com/@techthropic) · [X](https://x.com/techthropic)

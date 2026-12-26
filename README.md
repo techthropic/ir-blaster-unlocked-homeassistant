@@ -88,7 +88,7 @@ An update may remove it: copy it again. Without it, the wizard tries codes by de
 
 The remote still worked. What disappeared was the app.
 
-Who gets to decide when something you paid for stops working? That's the question behind **Techthropic**, a documentary channel, in Spanish, about technology and the power behind it. The first films are on the way:
+Who gets to decide when something you paid for stops working? That's one of the questions behind **Techthropic**, a documentary channel, in Spanish, about how technology changes culture, power, the economy and daily life. The first films are on the way:
 **[subscribe on YouTube to catch the first one](https://www.youtube.com/@Techthropic)**.
 
 Also on [Instagram](https://www.instagram.com/techthropic) · [TikTok](https://www.tiktok.com/@techthropic) · [X](https://x.com/techthropic)
